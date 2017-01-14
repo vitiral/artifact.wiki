@@ -1,0 +1,14 @@
+This is a guide for those who wish to help contribute to rst. First of all, thank you for your generostity! Your time and skills is what makes open source works.
+
+Here are some initial documentation about rst that are useful to be familiar with:
+
+- [The purpose of rst|The purpose of rst]
+- [User's guide to rst|User's guide to rst]
+
+Here is some useful information:
+- bugs are tracked [at the github issues page](https://github.com/vitiral/rst/issues)
+- This wiki is used for user documentation
+- Requirements/specs/etc are documented using rst itself (we are eating our own dog food) and are [located here](https://github.com/vitiral/rst/tree/master/reqs)
+- we have a [gitter room](https://gitter.im/rst-app/Lobby?source=orgpage) for quick questions by users and brief discussion between contributors.
+
+In general, I prefer to use gitter for general coding questions, and use github for all conversations regarding the project. I prefer to have all conversation about the project be as public as possible, so that if new members are confused they search the issue threads.
