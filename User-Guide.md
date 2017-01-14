@@ -1,10 +1,10 @@
-Welcome to the user's guide to using rst! rst is a requirements tracking
+Welcome to the user's guide for rst! rst is a requirements tracking
 tool made for developers, to learn more about it's overall purpose,
 check out the [project homepage](http://www.github.com/vitiral/rst).
 
 This guide is a basic overview of rst, for a more in-depth guide check out
-the [[In Depth Guide|In Depth Guide]], which can also be run interactively
-via the command line.
+the [[In Depth Guide]], which can also be run interactively
+at the cmdline via `rst tutorial`.
 
 # Installation
 
@@ -38,3 +38,109 @@ You can also install rst with cargo
 > Note: on windows, you will have to manually compile the javascript code.
 > Simply `cd web-ui; npm run build` and it will be compiled.
 
+
+# Ultra Simple Tutorial
+> **For a full tutorial, go to [[In Depth Guide]] and/or install rst and run `rst tutorial`**
+
+In this tutorial we will write an ultra simple "hello world" program while tracking
+the requirements for it. The example language is python, but rst can track any language.
+
+The process for doing this would be as follows:
+ - `mkdir example; cd example`: make an empty folder
+ - `rst init`: initialize the project for tracking requirements
+ - edit `reqs/design.toml` in your favorite editor to write your requirements and design.
+    This might look like:
+```
+# reqs/design.toml
+[REQ-purpose]
+text = '''
+we need to be able to say hello to both the world and aliens
+'''
+
+[REQ-world]
+partof = "REQ-purpose"
+text = '''
+there **shall** be way to say hello to the world. All of it.
+'''
+
+[SPC-world]
+text = '''
+The hello-world function shall say hello by printing it on
+the cmdline
+'''
+
+[TST-world]
+text = '''
+To make this testable, there will be an intermediary
+function that can test it before printing.
+'''
+
+[REQ-aliens]
+partof = "REQ-purpose"
+text = '''
+there **shall also** be a way to say hello to aliens, but
+that will be harder
+'''
+
+[SPC-aliens]
+text = '''
+I think we should use SETI or something
+'''
+```
+- now run `rst ls` to see everything you've written formatted nicely in a table
+    (it's all red because none of it is implemented yet!)
+
+Let's pause here for a second and talk about what has happened. We have:
+- wrote our high level purpose (REQ-purpose)
+- wrote a sub-requirement (REQ-world) and linked it to REQ-purpose using
+    "partof". Look in the output of `rst ls` for the `parts` field and
+    notice that the links exist.
+- wrote a specification for that requirement (SPC-world) which is linked
+    automatically to REQ-world because it has the same name.
+- wrote a test design for that specification (TST-world) which is also
+    linked automatically.
+- wrote some other requirements/specs for aliens, which we want to implement
+    in the future
+
+Okay, now that we've written our requirements and design, let's implement them
+and see how good rst is at tracking!
+ - `mkdir src`
+ - edit `src/hello.py` in your favorite editor
+```
+#!/usr/bin/python2
+
+def _hello_world():
+    ''' an intermediary function to allow for testing '''
+    return "hello world!"
+
+def test_greeting():
+    '''
+    test that the greeting works as expected
+    partof: #TST-world
+    '''
+    assert _hello_world() == "hello world!"
+
+def hello_world():
+    '''
+    say hello to the world
+    partof: #SPC-world
+    '''
+    print _hello_world()
+
+if __name__ == '__main__':
+    test_greeting()
+    hello_world()
+```
+ - `python2 src/hello.py`: it says hello world! That is good design :)
+ - edit `.rst/settings.toml` and add `"{repo}/src"` to `code_paths`
+ - `rst ls` to show what you have accomplished -- many things are now
+    green, good job!
+
+![rst ls example](http://i.imgur.com/GrDFLxr.png?1)
+
+ - `rst check` to validate that there are no errors
+ - `rst server` to host the requirements on a server and view it a browser
+
+As you can see, we've finished our specs and tests for saying hello to the world,
+but not to the aliens. If the aliens arrived, it would be nice to know whether you
+can say hello -- **rst** can help you do that!
