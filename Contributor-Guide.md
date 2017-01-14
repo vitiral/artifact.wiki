@@ -6,6 +6,7 @@ Here are some initial documentation about rst that are useful to be familiar wit
 - [[User's guide to rst|User's guide to rst]]
 
 Here is some useful information:
+- install the [[Developer Build System]]
 - bugs are tracked [at the github issues page](https://github.com/vitiral/rst/issues)
 - This wiki is used for user documentation
 - [Artifacts](https://github.com/vitiral/rst/tree/master/reqs) (i.e. requirements, specs and tests) are documented using rst itself -- we eat our own dog food.
