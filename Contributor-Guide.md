@@ -2,8 +2,8 @@ This is a guide for those who wish to help contribute to rst. First of all, than
 
 Here are some initial documentation about rst that are useful to be familiar with:
 
-- [The purpose of rst|The purpose of rst]
-- [User's guide to rst|User's guide to rst]
+- [[The purpose of rst|The purpose of rst]]
+- [[User's guide to rst|User's guide to rst]]
 
 Here is some useful information:
 - bugs are tracked [at the github issues page](https://github.com/vitiral/rst/issues)
