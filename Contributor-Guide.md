@@ -13,3 +13,12 @@ Here is some useful information:
 - we have a [gitter room](https://gitter.im/rst-app/Lobby?source=orgpage) for quick questions by users and brief discussion between contributors.
 
 In general, I prefer to use gitter for general coding questions, and use github for all conversations regarding the project. I prefer to have all conversation about the project be as public as possible, so that if new members are confused they search the issue threads.
+
+
+# University Project
+rst has been selected for the Senior project by students Dan Kaufman and Jack McQuown,
+welcome!
+
+We will be using gitter for chatting, github for discussing, etc. Our meetings notes
+will be recorded at: [[Standup Notes]]
+
