@@ -1,6 +1,6 @@
 **[github project](http://www.github.com/vitiral/rst)**
 
-##rst Wiki
+## Wiki
 * **[[Home]]**
 * **[[User Guide]]**
 * **[[Contributor Guide]]**
