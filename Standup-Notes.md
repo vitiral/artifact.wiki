@@ -1,4 +1,8 @@
 # Standup Notes
+Note: standups are hosted on google hangouts at: http://tiny.cc/rst-hangout
+
+Standups are every Monday at 12:00 MST / 2:00 EST and Thursday at 4:30 MST / 6:30 EST
+
 ## 2017-01-18
 - timetable:
     - start: now
