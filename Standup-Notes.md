@@ -3,6 +3,12 @@ Note: standups are hosted on google hangouts at: http://tiny.cc/rst-hangout
 
 Standups are every Monday at 12:00 MST / 2:00 EST and Thursday at 4:30 MST / 6:30 EST
 
+## 2017-01-19
+New Teamate: Austin. Welcome!
+
+Action items: same as yesterday
+
+
 ## 2017-01-18
 - timetable:
     - start: now
@@ -10,10 +16,10 @@ Standups are every Monday at 12:00 MST / 2:00 EST and Thursday at 4:30 MST / 6:3
     - deliverable: presentation to class
 
 New Teamates:
-- jack:
+- Jack:
     - never worked with functional programming, want to
     - never worked on open source, want to
-- dan:
+- Dan:
     - knows a little rust
     - enjoys learning system level programming
 
