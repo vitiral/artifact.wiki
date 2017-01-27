@@ -3,6 +3,14 @@ Note: standups are hosted on google hangouts at: http://tiny.cc/rst-hangout
 
 Standups are every Monday at 12:00 MST / 2:00 EST and Thursday at 4:30 MST / 6:30 EST
 
+## 2017-01-26
+- We will be using Agile and Zenhub. Action item: read about it and install Zenhub
+- if you get the chance, check out [my new book][1]. It would be good if one person
+    at least checked it out and determined if it was rubbish so that the rest of the
+    team wasn't subjected to it if it were.
+
+[1]: https://vitiral.gitbooks.io/software-quality-for-developers/content/
+
 ## 2017-01-19
 New Teamate: Austin. Welcome!
 
