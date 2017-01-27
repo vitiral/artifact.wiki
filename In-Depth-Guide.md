@@ -3,7 +3,7 @@ One is a book which is being written by the author of rst which directly uses
 the tool while teaching other useful tools and development best
 practices. It can be found here:
 
-https://github.com/vitiral/quality-book/blob/master/1
+https://vitiral.gitbooks.io/simple-quality/content/
 
 The other is the rst interactive tutorial which can be accessed
 directly on the command line through the rst tool itself. Both
