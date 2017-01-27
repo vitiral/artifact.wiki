@@ -1,13 +1,18 @@
 There are two in-depth guides which build on eachother.
-One is a book which is being written by the author of rst which directly uses
-the tool while teaching other useful tools and development best
-practices. It can be found here:
+
+The first is a book which is currently being written by the author of rst.
+This tutorial directly uses rst to track requirements while *also* teaching
+other useful tools and development best practices.
+
+This tutorial is especially recommended for new developers, or those
+who want to know how to unify their quality best practices.
+
+It can be found here:
 
 https://vitiral.gitbooks.io/simple-quality/content/
 
 The other is the rst interactive tutorial which can be accessed
-directly on the command line through the rst tool itself. Both
-guides focus on learning by doing.
+directly on the command line through the rst tool itself.
 
 To run the interactive tutorial, [[install rst|User Guide]] and run
 ```
