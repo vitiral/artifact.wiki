@@ -1,5 +1,5 @@
 # Standup Notes
-Note: standups are hosted on google hangouts at: http://tiny.cc/rst-hangout
+Note: standups are hosted on google hangouts at: http://tiny.cc/artifact-hangout
 
 Standups are every Monday at 12:00 MST / 2:00 EST and Thursday at 4:30 MST / 6:30 EST
 

@@ -1,9 +1,9 @@
-# rst Best Practices
+# artifact Best Practices
 
-These are a few of the (alpha) best practices when using rst.
+These are a few of the (alpha) best practices when using artifact.
 
 ### too-many-pieces: Do not break into too many pieces
-rst is a great tool for breaking up your design, so much so that it is
+artifact is a great tool for breaking up your design, so much so that it is
 tempting to specify every detail as it's own requirement. Don't!
 
 Avoid this:
@@ -58,12 +58,12 @@ something `SPC-foo-1` just break down the different items of
 Then, if you want to reference it in your source code,
 just say something like `see SPC-foo.1`.
 
-Periods (`.`) are actually invalid characters in rst, and there
+Periods (`.`) are actually invalid characters in artifact, and there
 is a possibly that the above will actually be seen to mean something
 special.
 
 ### abbreviations: abbreviate names
-rst is intended to be used as a cmd line tool, so keeping
+artifact is intended to be used as a cmd line tool, so keeping
 names short is very nice.
 
 This is mostly useful for larger projects.
@@ -92,6 +92,6 @@ Now your requirements look like `REQ-TP-drive` and `REQ-RR-protocol`,
 which is much shorter and more readable when looking at a large list.
 
 ### uniformity: keep names uniform
-rst automatically makes SPC-foo a partof REQ-foo and that is
+artifact automatically makes SPC-foo a partof REQ-foo and that is
 because they should be related. Make sure your requirement
 names have meaning.
