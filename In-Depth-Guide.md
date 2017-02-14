@@ -1,10 +1,10 @@
 There are two in-depth guides which build on eachother.
 
-The first is a book which is currently being written by the author of rst.
-This tutorial directly uses rst to track requirements while *also* teaching
-other useful tools and development best practices.
+The first is a book titled Simple Quality which is currently being written by
+the author of rst. The book directly uses rst to track requirements while
+*also* teaching other useful tools and development best practices.
 
-This tutorial is especially recommended for new developers, or those
+The book is especially recommended for new developers, or those
 who want to know how to unify their quality best practices.
 
 It can be found here:
