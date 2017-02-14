@@ -4,7 +4,7 @@ check out the [project homepage](http://www.github.com/vitiral/rst).
 
 This guide is a basic overview of rst, for a more in-depth guide check out
 the [[In Depth Guide]], which can also be run interactively
-at the cmdline via `rst tutorial`.
+at the cmdline via `art tutorial`.
 
 # Installation
 
@@ -40,14 +40,14 @@ You can also install rst with cargo
 
 
 # Ultra Simple Tutorial
-> **For a full tutorial, go to [[In Depth Guide]] and/or install rst and run `rst tutorial`**
+> **For a full tutorial, go to [[In Depth Guide]] and/or install rst and run `art tutorial`**
 
 In this tutorial we will write an ultra simple "hello world" program while tracking
 the requirements for it. The example language is python, but rst can track any language.
 
 The process for doing this would be as follows:
  - `mkdir example; cd example`: make an empty folder
- - `rst init`: initialize the project for tracking requirements
+ - `art init`: initialize the project for tracking requirements
  - edit `reqs/design.toml` in your favorite editor to write your requirements and design.
     This might look like:
 ```
@@ -87,13 +87,13 @@ text = '''
 I think we should use SETI or something
 '''
 ```
-- now run `rst ls` to see everything you've written formatted nicely in a table
+- now run `art ls` to see everything you've written formatted nicely in a table
     (it's all red because none of it is implemented yet!)
 
 Let's pause here for a second and talk about what has happened. We have:
 - wrote our high level purpose (REQ-purpose)
 - wrote a sub-requirement (REQ-world) and linked it to REQ-purpose using
-    "partof". Look in the output of `rst ls` for the `parts` field and
+    "partof". Look in the output of `art ls` for the `parts` field and
     notice that the links exist.
 - wrote a specification for that requirement (SPC-world) which is linked
     automatically to REQ-world because it has the same name.
@@ -133,13 +133,13 @@ if __name__ == '__main__':
 ```
  - `python2 src/hello.py`: it says hello world! That is good design :)
  - edit `.rst/settings.toml` and add `"{repo}/src"` to `code_paths`
- - `rst ls` to show what you have accomplished -- many things are now
+ - `art ls` to show what you have accomplished -- many things are now
     green, good job!
 
 ![rst ls example](http://i.imgur.com/GrDFLxr.png?1)
 
- - `rst check` to validate that there are no errors
- - `rst server` to host the requirements on a server and view it a browser
+ - `art check` to validate that there are no errors
+ - `art server` to host the requirements on a server and view it a browser
 
 As you can see, we've finished our specs and tests for saying hello to the world,
 but not to the aliens. If the aliens arrived, it would be nice to know whether you

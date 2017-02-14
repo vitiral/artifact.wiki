@@ -15,7 +15,7 @@ Avoid this:
 
 If you can write out your SQL table specification in a single requirement, do that!
 Just because you will break things apart in your code doesn't mean you should break
-it apart in your design docs. Doing so pollutes your docs when you run `rst ls` and is a
+it apart in your design docs. Doing so pollutes your docs when you run `art ls` and is a
 nightmare to maintain.
 
 
