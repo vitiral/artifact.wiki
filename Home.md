@@ -9,6 +9,8 @@ use artifact and tutorials on requirements tracking in general.
     to get a quick overview of what artifact is for.
 - [[User Guide]]: go here for a quick example of how to use artifact and what artifact looks
     like
+- [[Exporting Html]]: see how to export your design docs into a searchable
+    static webpage that can be hosted through github
 - [[In Depth Guide]]: go here for a more in depth guide on how to use artifact's features
 - reach the primary maintaner at vitiral@gmail.com or [@vitiral](https://twitter.com/vitiral)
 
