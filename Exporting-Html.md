@@ -1,6 +1,6 @@
 The `art export html` command can be used to create a static site which
 is included on github. For an example, see
-[artifact's own design docs](http://vitiral.github.io/artifact/)
+[artifact's own design docs](http://vitiral.github.io/artifact/#artifacts/REQ-1)
 
 In order to make a github page for your site that hosts your design documents:
 - [activate github pages](https://pages.github.com/) (we will be using the
