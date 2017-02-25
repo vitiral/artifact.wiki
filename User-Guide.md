@@ -21,25 +21,13 @@ for windows10.
 
 ## Installing with [cargo](https://github.com/rust-lang/cargo)
 
-> Note: this method will include a json-rpc server but not the web-ui frontend.
-> For instructions on how to install the whole package from source, see the
-> [[Developer build system|Developer build system]].
+Install rust with [rustup](https://github.com/rust-lang-nursery/rustup.rs) and
+type `cargo install artifact-app` (upgrade with `-f`)
 
-You can also install artifact with cargo
-- First, install rust and cargo with [rustup](https://github.com/rust-lang-nursery/rustup.rs)
-- If you want the web-ui, also install [node.js](https://nodejs.org/en/) by downloading or
-    via your package manager
-- If you want the web-ui, run `npm install -g elm webpack`
-- clone the source code and cd: `git clone https://github.com/vitiral/artifact.git; cd artifact`
-- compile the code: `cargo build --release --features web`
+Note that as of version 0.6.1 this will not include the web server (but does have static
+html export). That will be fixed in the next release.
 
-> Note: you can leave of "--features web" if you only want the command line ui
-
-> Note: on windows, you will have to manually compile the javascript code.
-> Simply `cd web-ui; npm run build` and it will be compiled.
-
-
-# Ultra Simple Tutorial
+# Hello World Tutorial
 > **For a full tutorial, go to [[In Depth Guide]] and/or install artifact and run `art tutorial`**
 
 In this tutorial we will write an ultra simple "hello world" program while tracking
