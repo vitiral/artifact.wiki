@@ -10,8 +10,9 @@ familiar with:
 - install the [[Developer Build System]]
 - bugs are tracked [at the github issues page][2]
 - This wiki is used for user documentation
-- [Artifacts][3] (i.e. requirements, specs and tests) are documented using
-    artifact itself -- we eat our own dog food.
+- [The design docs][5] (i.e. requirements, specs and tests) are documented using
+    artifact itself -- we eat our own dog food. They are written in the
+    [design folder][3]
 - we have a [gitter room][4] for quick questions by users and brief discussion
     between contributors.
 
@@ -22,8 +23,9 @@ they search the issue threads.
 
 [1]: http://www.github.com/vitiral/artifact
 [2]: https://github.com/vitiral/artifact/issues
-[3]: https://github.com/vitiral/artifact/tree/master/reqs
+[3]: https://github.com/vitiral/artifact/tree/master/design
 [4]: https://gitter.im/artifact-app/Lobby?source=orgpage
+[5]: https://vitiral.github.io/artifact/#artifacts/req-1
 
 ## Pull Requests
 Pull requests should be kept short, doing only a "single thing".
