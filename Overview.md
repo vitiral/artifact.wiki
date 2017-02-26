@@ -85,4 +85,4 @@ Now run: `art export html`
 This exports our artifacts as html. Open `index.html` in the browser of your
 choice. It should look like this: https://vitiral.github.io/artifact-example/
 
-That's the entire overview. For a larger tutorial see the [[In Depth Guide]]
+For a more in depth tutorial see the [[In Depth Guide]]

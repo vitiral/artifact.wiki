@@ -1,14 +1,12 @@
-# artifact Best Practices
-
 These are a few of the (alpha) best practices when using artifact.
 
 ### use-features: use the features of artifact
 
-Artifact contains several useful featues. Use them!
+Artifact contains several useful features. Use them!
 
 - `art check`: makes sure your references are all valid both in code and in your
   artifacts.
-- `art fmt`: formats your artifacts
+- `art fmt`: format your artifacts
 
 ### too-many-pieces: Do not break into too many pieces
 artifact is a great tool for breaking up your design, so much so that it is
@@ -30,7 +28,7 @@ requirements.
 
 Instead, consider having:
 
-- REQ-ui
+- REQ-ui: high level ui requirements
 - REQ-cmd: partof=REQ-ui
 - REQ-web: partof=REQ-ui
 - REQ-gui: partof=REQ-ui
@@ -39,9 +37,10 @@ This keeps the breakdown obvious but also keeps the names short.
 
 ### short-names: Keep artifact names as short as possible
 Nobody wants to read `REQ-ui-web-design-frontend-edit-text`. That level of
-nesting is simply not necessary. Something like `REQ-web-edit` will suffice. If
-it doesn't you probably need to combine and trim down your requirements.
+nesting is simply not necessary. Something like `REQ-web-edit` will suffice.
 
+Try and combine such detail into a single artifact. Linking is cool, but don't
+get carried away!
 
 ### useful-numbers: Use simple numbers as the first value
 ### for special requirements
@@ -56,28 +55,23 @@ The following nomenclature is recommended: `ART-X-topic` where
     what **shall, will and should** will mean.
 **1. purpose requirements**: These detail at the highest possible level
     what the project is for and are always REQuirements
-
-Typically anything that begins with 0-1 will **not** be implemented
-directly in code, but instead have sub-artifacts.
-
-Additional artifacts will **not** have a number in front of them.
+N. Use additional ones as needed, but be wary! Not many projects need more.
 
 ### no-numbers: Use only human readable names
-Except for the useful-numbers in the previous section, artifact
-names should avoid using numbers. If you are tempted to call
-something `SPC-foo-1` just break down the different items of
-`foo` in a bullet point list in it's `text` field.
+Except for as noted in the previous section, artifact names should avoid using
+numbers. If you are tempted to call something `SPC-foo-1` just break down the
+different items of `foo` in a bullet point list in it's `text` field.
 
 Then, if you want to reference it in your source code,
 just say something like `see SPC-foo.1`.
 
 > Note: Periods (`.`) are actually invalid characters in artifact, and there
 > is a possibly that the above will actually be seen to mean something
-> special.
+> special when linked in source code.
 
 ### abbreviations: abbreviate names
-artifact is intended to be used as a cmd line tool, so keeping
-names short is very nice.
+artifact is intended to be used as a cmd line tool, so keeping names short is
+very nice.
 
 This is mostly useful for larger projects.
 
@@ -106,6 +100,6 @@ Now your requirements look like `REQ-TP-drive` and `REQ-RR-protocol`,
 which is much shorter and more readable when looking at a large list.
 
 ### uniformity: keep names uniform
-artifact automatically makes `SPC-foo` a partof `REQ-foo` and that is
-because they should be related. Make sure your requirement
-names have meaning.
+artifact automatically makes `SPC-foo` a partof `REQ-foo` and that is because
+they should be related. Make sure your requirement names have meaning.
+
