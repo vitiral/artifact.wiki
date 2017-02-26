@@ -2,28 +2,45 @@
 
 These are a few of the (alpha) best practices when using artifact.
 
+### use-features: use the features of artifact
+
+Artifact contains several useful featues. Use them!
+
+- `art check`: makes sure your references are all valid both in code and in your
+  artifacts.
+- `art fmt`: formats your artifacts
+
 ### too-many-pieces: Do not break into too many pieces
 artifact is a great tool for breaking up your design, so much so that it is
-tempting to specify every detail as it's own requirement. Don't!
+tempting to specify every detail as it's own requirement.
 
 Avoid this:
-- SPC-db-table
-- SPC-db-table-names
-- SPC-db-table-transactions
-- SPC-db-table-stores
-- etc...
+- SPC-ui-cmd
+- SPC-ui-cmd-ls
+- SPC-ui-cmd-fmt
+- SPC-ui-web
+- SPC-ui-web-list
+- SPC-ui-web-edit
+- SPC-ui-gui
+- ... etc...
 
-If you can write out your SQL table specification in a single requirement, do that!
-Just because you will break things apart in your code doesn't mean you should break
-it apart in your design docs. Doing so pollutes your docs when you run `art ls` and is a
-nightmare to maintain.
+There is no reason to have the `ui` prefix -- each of these are almost
+completely different components and doesn't aid in understanding your
+requirements.
 
+Instead, consider having:
+
+- REQ-ui
+- REQ-cmd: partof=REQ-ui
+- REQ-web: partof=REQ-ui
+- REQ-gui: partof=REQ-ui
+
+This keeps the breakdown obvious but also keeps the names short.
 
 ### short-names: Keep artifact names as short as possible
 Nobody wants to read `REQ-ui-web-design-frontend-edit-text`. That level of
-nesting is simply not necessary. Something like `REQ-ui-edit` or `REQ-web-edit`
-will suffice. If it doesn't you probably need to combine and trim down your
-requirements.
+nesting is simply not necessary. Something like `REQ-web-edit` will suffice. If
+it doesn't you probably need to combine and trim down your requirements.
 
 
 ### useful-numbers: Use simple numbers as the first value
@@ -39,12 +56,8 @@ The following nomenclature is recommended: `ART-X-topic` where
     what **shall, will and should** will mean.
 **1. purpose requirements**: These detail at the highest possible level
     what the project is for and are always REQuirements
-**2. high-level requirements**: These are either requirements,
-    specifications, risks or tests and detail the general strategy
-    that things will be accomplished. For SPC you can think of these
-    as your "high level design"
 
-Typically anything that begins with 0-2 will **not** be implemented
+Typically anything that begins with 0-1 will **not** be implemented
 directly in code, but instead have sub-artifacts.
 
 Additional artifacts will **not** have a number in front of them.
@@ -58,9 +71,9 @@ something `SPC-foo-1` just break down the different items of
 Then, if you want to reference it in your source code,
 just say something like `see SPC-foo.1`.
 
-Periods (`.`) are actually invalid characters in artifact, and there
-is a possibly that the above will actually be seen to mean something
-special.
+> Note: Periods (`.`) are actually invalid characters in artifact, and there
+> is a possibly that the above will actually be seen to mean something
+> special.
 
 ### abbreviations: abbreviate names
 artifact is intended to be used as a cmd line tool, so keeping
@@ -68,7 +81,7 @@ names short is very nice.
 
 This is mostly useful for larger projects.
 
-It is also good to define all your abbreviations `REQ-0-brev`
+It is also good to define all your abbreviations in `REQ-0-abbreviations`
 
 ### prefix-acronyms: create acronyms for your prefixes
 Use an acronym or abbreviation for your prefixes.
@@ -80,6 +93,7 @@ following features:
 - data availability
 - data recovery
 - remote replication
+
 It would be annoying to have artifacts like `REQ-transport-drive`
 or `REQ-remote_replication-protocol`. Instead, use an acronyms:
 
@@ -92,6 +106,6 @@ Now your requirements look like `REQ-TP-drive` and `REQ-RR-protocol`,
 which is much shorter and more readable when looking at a large list.
 
 ### uniformity: keep names uniform
-artifact automatically makes SPC-foo a partof REQ-foo and that is
+artifact automatically makes `SPC-foo` a partof `REQ-foo` and that is
 because they should be related. Make sure your requirement
 names have meaning.
