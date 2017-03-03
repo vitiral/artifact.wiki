@@ -10,7 +10,7 @@ only, but should work for any OS (all tools are cross-platform)
 - clone the source code and navigate to it
     - `git clone https://github.com/vitiral/artifact.git; cd artifact`
 - compile the code:
-    - `cargo build --release --features web`
+    - `cargo build --release --features server`
 - run all the commands in the `update` command at the end of the
     [justfile][3] (or run `just update` if you have just installed)
 
